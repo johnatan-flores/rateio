@@ -1,7 +1,7 @@
 # Rateio
 
-[![CI](https://github.com/johnatantech/rateio/actions/workflows/ci.yml/badge.svg)](https://github.com/johnatantech/rateio/actions/workflows/ci.yml)
-[![Abrir no GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/johnatantech/rateio)
+[![CI](https://github.com/johnatan-flores/rateio/actions/workflows/ci.yml/badge.svg)](https://github.com/johnatan-flores/rateio/actions/workflows/ci.yml)
+[![Abrir no GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/johnatan-flores/rateio)
 
 Divisor de despesas em grupo que calcula **quem deve para quem com o menor número de transferências** e gera o **Pix copia e cola** de cada acerto, com o valor exato e a chave de quem vai receber.
 
@@ -207,4 +207,4 @@ rateio/
 
 ## Autor
 
-**Johnatan Flores** · [GitHub](https://github.com/johnatantech) · [LinkedIn](https://www.linkedin.com/in/johnatan-flores-67595a221/)
+**Johnatan Flores** · [GitHub](https://github.com/johnatan-flores) · [LinkedIn](https://www.linkedin.com/in/johnatan-flores-67595a221/)
