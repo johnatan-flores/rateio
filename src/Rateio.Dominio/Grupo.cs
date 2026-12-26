@@ -108,7 +108,7 @@ public sealed class Grupo
                 "Registre os pagamentos primeiro.");
     }
 
-    /// <summary>Transferências mínimas sugeridas para zerar o grupo.</summary>
+    /// <summary>Transferências sugeridas para zerar o grupo (no máximo n − 1).</summary>
     public IReadOnlyList<Transferencia> SugerirAcertos() => SimplificadorDeDividas.Simplificar(CalcularSaldos());
 
     public Dinheiro TotalGasto => _despesas.Select(d => d.Valor).Somar();

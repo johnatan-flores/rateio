@@ -29,7 +29,7 @@ public static class GruposEndpoints
 
         grupos.MapGet("/{grupoId:guid}/saldos", ObterSaldos).WithTags("Acertos").WithSummary("Saldo de cada participante");
         grupos.MapGet("/{grupoId:guid}/acertos", SugerirAcertos).WithTags("Acertos")
-            .WithSummary("Transferências mínimas para zerar o grupo, com Pix copia e cola");
+            .WithSummary("Transferências sugeridas (no máximo n − 1) para zerar o grupo, com Pix copia e cola");
         grupos.MapGet("/{grupoId:guid}/pagamentos", ListarPagamentos).WithTags("Acertos").WithSummary("Pagamentos registrados");
         grupos.MapPost("/{grupoId:guid}/pagamentos", RegistrarPagamento).WithTags("Acertos")
             .WithSummary("Marca um acerto como pago");
